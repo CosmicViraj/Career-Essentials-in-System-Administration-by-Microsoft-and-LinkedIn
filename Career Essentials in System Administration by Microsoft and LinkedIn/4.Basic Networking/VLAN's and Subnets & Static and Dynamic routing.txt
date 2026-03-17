@@ -1,0 +1,59 @@
+4.6.Here’s an in-depth look at the concepts covered in the video on "VLANs and subnets":
+
+Subnet Masks:
+Purpose: Subnet masks are used to divide an IP address into a network and host portion. This helps in organizing and securing the network.
+Structure: They are represented by contiguous 1s and 0s. For example, a /24 subnet mask means the first 24 bits are for the network, and the remaining bits are for hosts.
+CIDR Notation: CIDR (Classless Inter-Domain Routing) notation, like /24 or /28, indicates the number of bits used for the network portion. A /24 provides 254 usable IP addresses, while a /28 increases the number of networks but reduces the number of available IP addresses.
+
+VLANs (Virtual Local Area Networks):
+Definition: VLANs are used to create separate networks within a single switch. This is done without needing separate physical routers.
+Layer Three Switch: With the advent of layer three switches, VLANs can be routed internally within the switch, mimicking the function of routers.
+Configuration: Each port on a layer three switch can be configured to act as a router. VLANs are assigned to specific ports, and access control lists can be created to manage communication and security.
+Benefits: VLANs help in segmenting network traffic, enhancing security, and reducing broadcast traffic. This is particularly useful in large networks to keep different types of traffic separate.
+
+Practical Applications:
+Network Segmentation: VLANs and subnets allow sysadmins to segment traffic between users and devices, increasing security and efficiency.
+Security: By using VLANs, sensitive data can be isolated from general network traffic, reducing the risk of unauthorized access.
+Performance: Reducing broadcast traffic through VLANs can improve network performance, which is crucial in environments with high data traffic.
+
+Understanding these concepts can be beneficial in managing network infrastructure efficiently, especially in large organizations like the one you work for. This knowledge is also valuable for your career growth, as it provides a strong foundation in network administration, which is a critical aspect of system administration.
+
+
+__________________________________________________________________
+
+
+
+4.7.Here's an in-depth look at the concepts covered in the video on "Static and dynamic routing":
+
+Static Routing:
+Definition: Static routing involves manually configuring routes to direct network traffic. This is useful for small networks or specific, unchanging routes.
+Commands and Syntax:
+Windows: Use the route add command to add a route. Adding /p makes it persistent across reboots. Example: route add 192.168.1.0 mask 255.255.255.0 192.168.0.1 /p.
+Cisco: Use the ip route command. Example: ip route 192.168.1.0 255.255.255.0 192.168.0.1.
+Cisco ASA Firewall: Use the route inside command. Example: route inside 192.168.1.0 255.255.255.0 192.168.0.1.
+
+Advantages: Provides control over routing paths and can be more secure since routes are not dynamically updated.
+Disadvantages: Requires manual updates, which can be time-consuming and prone to errors, especially in large or frequently changing networks.
+
+Dynamic Routing:
+Definition: Dynamic routing uses protocols to automatically adjust routes based on network changes. This is ideal for larger, more complex networks.
+Routing Information Protocol (RIP):
+Cisco: Use the router rip command to enable RIP. Example: router rip followed by version 2 and network 192.168.0.0.
+Windows: Install the Remote Access role and configure RIP through the Server Manager. This allows the Windows server to communicate with other devices using RIP.
+
+Advantages: Automatically updates routes, reducing manual configuration and adapting to network changes.
+Disadvantages: Can be less secure since routes are dynamically updated and may introduce routing loops if not properly managed.
+
+Practical Implications:
+Static Routing: Best for small, stable networks where routes do not change often. It provides precise control over routing paths.
+Dynamic Routing: Suitable for larger, dynamic networks where routes frequently change. It simplifies network management and ensures optimal routing paths.
+
+Understanding these concepts is crucial for managing network infrastructure efficiently. While your current role focuses on Android development, knowledge of networking can be beneficial, especially if you work on applications that require network communication or cloud services.
+
+Feel free to explore more videos in this course to deepen your understanding of system administration and network management!
+
+______________________________________________________________________________________
+
+
+
+
